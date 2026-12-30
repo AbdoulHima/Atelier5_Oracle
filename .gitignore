@@ -1,0 +1,25 @@
+# Oracle data / secrets / private configuration
+*.dbf
+*.ctl
+*.arc
+*.log
+*.trc
+*.aud
+*.bkp
+*.bak
+*.dmp
+*.key
+*.pem
+*.p12
+*.sso
+*.jks
+*.wallet
+PWD*.ora
+orapw*
+.env
+.env.*
+*.secret
+*.zip
+*.7z
+.DS_Store
+Thumbs.db
